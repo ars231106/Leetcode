@@ -1,12 +1,12 @@
 class Solution {
 public:
-    bool dfs_find_cycle(int numCourses, vector<vector<int>>& adj, vector<int>& visited, vector<int>& path, int node){
+    bool dfs_find_cycle(vector<vector<int>>& adj, vector<int>& visited, vector<int>& path, int node){
         visited[node] = 1;
         path[node] = 1;
 
         for(int i = 0; i<adj[node].size(); i++){
             if(!visited[adj[node][i]]){
-                if(dfs_find_cycle(numCourses, adj, visited, path, adj[node][i])){
+                if(dfs_find_cycle(adj, visited, path, adj[node][i])){
                     return true;
                 }
             }
@@ -31,10 +31,11 @@ public:
             adj[prerequisites[i][1]].push_back(prerequisites[i][0]);
         }
 
-        for(int i = 0; i<adj.size(); i++){
+        for(int i = 0; i<numCourses; i++){
             if(visited[i] != 1){
-                if(dfs_find_cycle(numCourses, adj, visited, path, i))
-                return false;
+                if(dfs_find_cycle(adj, visited, path, i)){
+                    return false;
+                }
             }
         }
 
