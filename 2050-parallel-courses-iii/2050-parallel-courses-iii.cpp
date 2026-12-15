@@ -29,11 +29,9 @@ public:
             int node = q.front();
             q.pop();
 
-            int node_finish = courseTime[node] + time[node - 1];
-
             for(int i = 0; i<adj[node].size(); i++){
                 indegree[adj[node][i]]--;
-                courseTime[adj[node][i]] = max(courseTime[adj[node][i]], node_finish);
+                courseTime[adj[node][i]] = max(courseTime[adj[node][i]], courseTime[node] + time[node - 1]);
 
                 if(indegree[adj[node][i]] == 0){
                     q.push(adj[node][i]);
