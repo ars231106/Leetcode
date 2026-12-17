@@ -153,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/ars231106/Leetcode/tree/master/0994-rotting-oranges) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ars231106/Leetcode/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [2050-parallel-courses-iii](https://github.com/ars231106/Leetcode/tree/master/2050-parallel-courses-iii) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/ars231106/Leetcode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights](https://github.com/ars231106/Leetcode/tree/master/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights) |
 | [4027-elevator-requests-iii](https://github.com/ars231106/Leetcode/tree/master/4027-elevator-requests-iii) |
 ## Hash Table
@@ -458,6 +459,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/ars231106/Leetcode/tree/master/0204-count-primes) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/ars231106/Leetcode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Number Theory
 |  |
 | ------- |
